@@ -34,62 +34,62 @@
 <rect x="552" y="216" width="322" height="211" rx="9" fill="#0d1722" stroke="#233343"/>
 <text x="43" y="241" fill="#58d5b0" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="start">01 / ACTIVITY SIGNAL</text>
 <text x="521" y="241" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">28 DAYS</text>
-<text x="43" y="267" fill="#e6f1f7" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="start">51 contributions</text>
-<text x="521" y="266" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">19 active days</text>
+<text x="43" y="267" fill="#e6f1f7" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="start">44 contributions</text>
+<text x="521" y="266" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">18 active days</text>
 <path d="M67 289H518" stroke="#22313e" stroke-dasharray="3 5"/>
 <text x="57" y="292" fill="#93a8b9" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">15</text>
 <path d="M67 334H518" stroke="#22313e" stroke-dasharray="3 5"/>
 <text x="57" y="337" fill="#93a8b9" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">7.5</text>
 <path d="M67 379H518" stroke="#22313e" stroke-dasharray="3 5"/>
 <text x="57" y="382" fill="#93a8b9" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">0</text>
-<rect x="72" y="337.00" width="10" height="42.00" rx="2" fill="#58d5b0"><title>2026-12-03: 7 contributions</title></rect>
-<rect x="88" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-04: 0 contributions</title></rect>
-<rect x="104" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-05: 0 contributions</title></rect>
-<rect x="120" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-06: 0 contributions</title></rect>
-<rect x="136" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-07: 0 contributions</title></rect>
-<rect x="152" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-08: 0 contributions</title></rect>
-<rect x="168" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-09: 0 contributions</title></rect>
-<rect x="184" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-10: 0 contributions</title></rect>
-<rect x="200" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-11: 0 contributions</title></rect>
-<rect x="216" y="361.00" width="10" height="18.00" rx="2" fill="#58d5b0"><title>2026-12-12: 3 contributions</title></rect>
-<rect x="232" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-13: 1 contributions</title></rect>
-<rect x="248" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-14: 1 contributions</title></rect>
-<rect x="264" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-15: 1 contributions</title></rect>
-<rect x="280" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-16: 1 contributions</title></rect>
-<rect x="296" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-17: 1 contributions</title></rect>
-<rect x="312" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-18: 1 contributions</title></rect>
-<rect x="328" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-19: 1 contributions</title></rect>
-<rect x="344" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-20: 1 contributions</title></rect>
-<rect x="360" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-21: 1 contributions</title></rect>
-<rect x="376" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-22: 1 contributions</title></rect>
-<rect x="392" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-23: 1 contributions</title></rect>
-<rect x="408" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-24: 1 contributions</title></rect>
-<rect x="424" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-25: 1 contributions</title></rect>
-<rect x="440" y="289.00" width="10" height="90.00" rx="2" fill="#58d5b0"><title>2026-12-26: 15 contributions</title></rect>
-<rect x="456" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-27: 1 contributions</title></rect>
-<rect x="472" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-28: 1 contributions</title></rect>
-<rect x="488" y="313.00" width="10" height="66.00" rx="2" fill="#58d5b0"><title>2026-12-29: 11 contributions</title></rect>
-<rect x="504" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-30: 0 contributions</title></rect>
-<text x="70" y="403" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">12-03</text>
-<text x="516" y="403" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">12-30</text>
+<rect x="72" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-04: 0 contributions</title></rect>
+<rect x="88" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-05: 0 contributions</title></rect>
+<rect x="104" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-06: 0 contributions</title></rect>
+<rect x="120" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-07: 0 contributions</title></rect>
+<rect x="136" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-08: 0 contributions</title></rect>
+<rect x="152" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-09: 0 contributions</title></rect>
+<rect x="168" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-10: 0 contributions</title></rect>
+<rect x="184" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-11: 0 contributions</title></rect>
+<rect x="200" y="361.00" width="10" height="18.00" rx="2" fill="#58d5b0"><title>2026-12-12: 3 contributions</title></rect>
+<rect x="216" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-13: 1 contributions</title></rect>
+<rect x="232" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-14: 1 contributions</title></rect>
+<rect x="248" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-15: 1 contributions</title></rect>
+<rect x="264" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-16: 1 contributions</title></rect>
+<rect x="280" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-17: 1 contributions</title></rect>
+<rect x="296" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-18: 1 contributions</title></rect>
+<rect x="312" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-19: 1 contributions</title></rect>
+<rect x="328" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-20: 1 contributions</title></rect>
+<rect x="344" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-21: 1 contributions</title></rect>
+<rect x="360" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-22: 1 contributions</title></rect>
+<rect x="376" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-23: 1 contributions</title></rect>
+<rect x="392" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-24: 1 contributions</title></rect>
+<rect x="408" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-25: 1 contributions</title></rect>
+<rect x="424" y="289.00" width="10" height="90.00" rx="2" fill="#58d5b0"><title>2026-12-26: 15 contributions</title></rect>
+<rect x="440" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-27: 1 contributions</title></rect>
+<rect x="456" y="373.00" width="10" height="6.00" rx="2" fill="#58d5b0"><title>2026-12-28: 1 contributions</title></rect>
+<rect x="472" y="313.00" width="10" height="66.00" rx="2" fill="#58d5b0"><title>2026-12-29: 11 contributions</title></rect>
+<rect x="488" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-30: 0 contributions</title></rect>
+<rect x="504" y="377.00" width="10" height="2.00" rx="2" fill="#2a3b4a"><title>2026-12-31: 0 contributions</title></rect>
+<text x="70" y="403" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">12-04</text>
+<text x="516" y="403" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">12-31</text>
 <text x="569" y="241" fill="#58d5b0" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="start">02 / LANGUAGE MIX</text>
 <text x="569" y="263" fill="#93a8b9" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start">Public source repos · by code bytes</text>
 <text x="569" y="285" fill="#dce8ef" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">HTML</text>
-<text x="855" y="285" fill="#58d5b0" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">30.4%</text>
+<text x="855" y="285" fill="#58d5b0" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">30.6%</text>
 <rect x="569" y="293" width="286" height="5" rx="2" fill="#21303e" stroke="none"/>
-<rect x="569" y="293" width="87.03535262097441" height="5" rx="2" fill="#58d5b0" stroke="none"/>
+<rect x="569" y="293" width="87.55660424307754" height="5" rx="2" fill="#58d5b0" stroke="none"/>
 <text x="569" y="318" fill="#dce8ef" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">Rust</text>
 <text x="855" y="318" fill="#64b5f6" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">13.7%</text>
 <rect x="569" y="326" width="286" height="5" rx="2" fill="#21303e" stroke="none"/>
-<rect x="569" y="326" width="39.20632147114678" height="5" rx="2" fill="#64b5f6" stroke="none"/>
+<rect x="569" y="326" width="39.103607954284655" height="5" rx="2" fill="#64b5f6" stroke="none"/>
 <text x="569" y="351" fill="#dce8ef" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">Python</text>
 <text x="855" y="351" fill="#bb9af7" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">10.7%</text>
 <rect x="569" y="359" width="286" height="5" rx="2" fill="#21303e" stroke="none"/>
-<rect x="569" y="359" width="30.575286269934168" height="5" rx="2" fill="#bb9af7" stroke="none"/>
+<rect x="569" y="359" width="30.495184514298607" height="5" rx="2" fill="#bb9af7" stroke="none"/>
 <text x="569" y="384" fill="#dce8ef" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">Other</text>
-<text x="855" y="384" fill="#f2c879" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">45.2%</text>
+<text x="855" y="384" fill="#f2c879" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">45.1%</text>
 <rect x="569" y="392" width="286" height="5" rx="2" fill="#21303e" stroke="none"/>
-<rect x="569" y="392" width="129.18303963794463" height="5" rx="2" fill="#f2c879" stroke="none"/>
+<rect x="569" y="392" width="128.84460328833921" height="5" rx="2" fill="#f2c879" stroke="none"/>
 <rect x="26" y="441" width="848" height="158" rx="9" fill="#0d1722" stroke="#233343"/>
 <text x="43" y="466" fill="#58d5b0" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="start">03 / REPOSITORY INDEX</text>
 <text x="856" y="466" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">RECENT PUSHES</text>
@@ -101,17 +101,17 @@
 <text x="43" y="516" fill="#dce8ef" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">locket-free</text>
 <text x="532" y="516" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">HTML</text>
 <text x="690" y="516" fill="#58d5b0" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">0</text>
-<text x="856" y="516" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">2026-12-30</text>
+<text x="856" y="516" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">2026-12-31</text>
 <path d="M43 527H856" stroke="#21303e"/>
 <text x="43" y="545" fill="#dce8ef" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">quyen2867</text>
 <text x="532" y="545" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">—</text>
 <text x="690" y="545" fill="#58d5b0" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">0</text>
-<text x="856" y="545" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">2026-12-30</text>
+<text x="856" y="545" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">2026-12-31</text>
 <path d="M43 556H856" stroke="#21303e"/>
 <text x="43" y="574" fill="#dce8ef" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">quyen2867.github.io</text>
 <text x="532" y="574" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">HTML</text>
 <text x="690" y="574" fill="#58d5b0" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">0</text>
 <text x="856" y="574" fill="#93a8b9" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">2026-12-29</text>
 <text x="26" y="625" fill="#7f94a6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="start">SOURCE / GITHUB API</text>
-<text x="874" y="625" fill="#7f94a6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">UPDATED / 2026-12-30 02:12 UTC</text>
+<text x="874" y="625" fill="#7f94a6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="400" text-anchor="end">UPDATED / 2026-12-31 01:55 UTC</text>
 </svg>
